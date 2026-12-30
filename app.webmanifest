@@ -1,0 +1,36 @@
+{
+  "name": "الحبايب 2",
+  "short_name": "الحبايب 2",
+  "description": "نموذج تصوّري للعرض، وليس الموقع الرسمي للمتجر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#c4000b",
+  "theme_color": "#c4000b",
+  "categories": [
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "assets/brand/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
